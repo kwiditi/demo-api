@@ -3,7 +3,7 @@ pipeline {
 
   environment {
     REGISTRY   = 'docker.io'
-    IMAGE_NAME = 'docker.io/TON_USER_DOCKERHUB/demo-api'
+    IMAGE_NAME = 'docker.io/kwiditi/demo-api'
     IMAGE_TAG  = "${env.BUILD_NUMBER}-${env.GIT_COMMIT.substring(0, 7)}"
   }
 
